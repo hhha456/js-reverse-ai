@@ -1,0 +1,19 @@
+# Browser Automation
+playwright>=1.40.0
+
+# AST Parsing
+esprima>=4.0.1
+# OR alternative with esprima-python
+# python-esprima>=4.0.1
+
+# HTTP Requests
+httpx>=0.25.0
+
+# Code Analysis
+networkx>=3.2  # For call graph analysis
+
+# Output
+rich>=13.7.0   # Pretty terminal output
+
+# Utils
+tqdm>=4.66.0
